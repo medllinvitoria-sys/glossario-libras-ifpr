@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Glossário HTML em Libras | Medllin Vitória Boichico</title>
+    <link href="Style.css" rel="stylesheet" />
+    <script defer="True" src="script.js"></script>
+  </head>
+  <body>
+    <noscript
+      >Ative o JavaScript para navegar nas seções deste protótipo. O TCC também
+      está disponível em PDF na pasta documentos.</noscript
+    >
+    <div id="glossario-wf" lang="pt-BR">
+      <div class="top">
+        <a href="#wf-conteudo">Ir para o conteúdo</a
+        ><span class="small"
+          >Protótipo inicial · vídeos a inserir neste pacote</span
+        >
+      </div>
+      <header>
+        <div class="brand">GLOSSÁRIO HTML EM LIBRAS</div>
+        <div>Projeto de TCC · Técnico em Informática para Internet</div>
+        <div class="small">
+          Referência institucional: IFPR · Campus Telêmaco Borba · protótipo
+          acadêmico
+        </div>
+      </header>
+      <nav aria-label="Navegação principal">
+        <button aria-pressed="true" data-page="inicio" type="button">
+          Início</button
+        ><button aria-pressed="false" data-page="glossario" type="button">
+          Glossário</button
+        ><button aria-pressed="false" data-page="tcc" type="button">
+          Conheça o TCC</button
+        ><button aria-pressed="false" data-page="recursos" type="button">
+          Recursos de apoio</button
+        ><button aria-pressed="false" data-page="fontes" type="button">
+          Fontes e continuidade</button
+        ><button aria-pressed="false" data-page="opiniao" type="button">
+          Sua opinião
+        </button>
+      </nav>
+      <main id="wf-conteudo" tabindex="-1">
+        <section data-panel="inicio">
+          <p class="small">Início</p>
+          <h1>Aprenda a estrutura inicial de uma página web</h1>
+          <div class="split">
+            <div>
+              <div
+                aria-label="Espaço reservado ao vídeo de boas-vindas em Libras"
+                class="video"
+                data-video="boas-vindas"
+                role="img"
+              >
+                <strong>Vídeo de boas-vindas em Libras</strong
+                ><span>Área reservada à gravação da estudante</span
+                ><span class="small"
+                  >Player acessível · sem reprodução automática</span
+                >
+              </div>
+            </div>
+            <div>
+              <h2>HTML em português e Libras</h2>
+              <p>
+                Consulte seis termos iniciais de Tecnologias Web. Cada termo
+                terá uma explicação, um vídeo em Libras e um exemplo.
+              </p>
+              <div class="row">
+                <button data-go="glossario" type="button">
+                  Explorar o glossário</button
+                ><button data-go="tcc" type="button">Conhecer o projeto</button
+                ><button data-go="recursos" type="button">
+                  Ver recursos de apoio
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section data-panel="glossario" hidden="">
+          <p class="small">Início / Glossário</p>
+          <h1>Glossário HTML</h1>
+          <p>Escolha um termo para consultar seu conteúdo.</p>
+          <div class="row" data-termbuttons=""></div>
+          <h2 id="wf-termo">&lt;html&gt; — documento HTML</h2>
+          <div class="split">
+            <div>
+              <div
+                aria-label="Espaço reservado ao vídeo do termo em Libras"
+                class="video"
+                data-video="html"
+                id="wf-video"
+                role="img"
+              >
+                <strong>Vídeo do termo em Libras</strong
+                ><span>Área reservada à gravação</span
+                ><span class="small"
+                  >Reproduzir · pausar · tela cheia no player final</span
+                >
+              </div>
+            </div>
+            <div>
+              <h3>Explicação em português</h3>
+              <p id="wf-def"></p>
+              <p class="small">
+                Texto demonstrativo do wireframe. Substituir pelo conteúdo
+                revisado a partir da obra de Henrique Castro.
+              </p>
+              <h3>Exemplo de uso</h3>
+              <pre id="wf-code"></pre>
+            </div>
+          </div>
+          <p class="note">
+            Fonte dos sinais e das explicações: Henrique Castro. Inserir ano,
+            página e link da obra após conferência.
+          </p>
+        </section>
+        <section data-panel="tcc" hidden="">
+          <p class="small">Início / Conheça o TCC</p>
+          <h1>Conheça o TCC</h1>
+          <p>O trabalho será apresentado em português e Libras, por seção.</p>
+          <p>
+            <a href="documentos/TCC_Medllin_Vitoria_Boichico.pdf"
+              >Baixar o TCC resumido em PDF</a
+            >
+          </p>
+          <label for="wf-secao">Seção do trabalho</label><br /><select
+            id="wf-secao"
+          >
+            <option value="1">1 Introdução</option>
+            <option value="2">2 Objetivos</option>
+            <option value="3">3 Método Adotado</option>
+            <option value="4">4 Levantamento De Dados</option>
+            <option value="5">5 Análise</option>
+            <option value="6">6 Projeto Do Sistema E Arquitetura</option>
+            <option value="7">7 Implantação</option>
+            <option value="8">8 Conclusão</option>
+            <option value="REFERÊNCIAS">Referências</option>
+          </select>
+          <div class="split">
+            <div>
+              <h2 id="wf-tcc-title">Introdução em Libras</h2>
+              <div
+                aria-label="Espaço reservado ao vídeo da seção selecionada"
+                class="video"
+                data-video="tcc-1"
+                id="tcc-video"
+                role="img"
+              >
+                <strong>Vídeo da seção em Libras</strong
+                ><span>Gravação da estudante</span>
+              </div>
+            </div>
+            <div>
+              <h2>Texto em português</h2>
+              <div id="wf-tcc-text"></div>
+              <p class="small">
+                Versões em português e Libras vinculadas à mesma seção.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section data-panel="fontes" hidden="">
+          <p class="small">Início / Fontes e continuidade</p>
+          <h1>Fontes e continuidade</h1>
+
+          <div>
+            <article aria-labelledby="ref-dissertacao">
+              <h2 id="ref-dissertacao">
+                Ficha de referência — Dissertação de Henrique Castro
+              </h2>
+              <p><strong>Autor:</strong> Henrique de Castro.</p>
+              <p>
+                <strong>Título:</strong>
+                <em
+                  >Glossário de sinais HTML em Libras: uma abordagem pela
+                  comunicabilidade das pessoas surdas.</em
+                >
+              </p>
+              <p>
+                <strong>Tipo e instituição:</strong> Dissertação, Universidade
+                Federal Fluminense.
+              </p>
+              <p>
+                <strong>Uso no projeto:</strong> fonte dos sinais e das
+                explicações dos termos iniciais. O projeto não criou novos
+                sinais.
+              </p>
+              <p>
+                <a href="https://app.uff.br/riuff/handle/1/37525"
+                  >Consultar registro da dissertação no RiUFF</a
+                >
+              </p>
+              <p>
+                <a href="https://educapes.capes.gov.br/handle/capes/1055881"
+                  >Consultar registro complementar no eduCapes</a
+                >
+              </p>
+              <p class="small">
+                Ano de defesa e páginas utilizadas: conferir na obra original.
+                Acesso aos registros: 8 dez. 2026.
+              </p>
+            </article>
+            <article aria-labelledby="ref-codigo">
+              <h2 id="ref-codigo">Código-fonte — Librário IFPR</h2>
+              <p>
+                BOICHICO, Medllin Vitória. Librário IFPR: código-fonte do
+                glossário HTML em Libras. Telêmaco Borba, 2026. Protótipo de
+                site educacional. Repositório GitHub: glossario-libras-ifpr.
+                Disponível em:
+                https://github.com/medllinvitoria-sys/glossario-libras-ifpr.
+              </p>
+              <p>
+                <a
+                  href="https://github.com/medllinvitoria-sys/glossario-libras-ifpr"
+                  >Consultar o código-fonte no GitHub</a
+                >
+              </p>
+              <p>
+                <a
+                  href="https://medllinvitoria-sys.github.io/glossario-libras-ifpr/"
+                  >Acessar o protótipo do Librário IFPR</a
+                >
+              </p>
+              <p>
+                Autoria acadêmica: Medllin Vitória Boichico. Orientação e
+                primeiro protótipo: Ana Paula Costacurta, com apoio do ChatGPT e
+                revisão da orientação.
+              </p>
+              <p class="small">
+                Endereços informados pela equipe. A disponibilidade pública
+                deverá ser conferida após a publicação.
+              </p>
+            </article>
+          </div>
+          <h2>Equipe e contribuições</h2>
+          <p>
+            Estudante: autoria e produção em Libras.<br />Orientação: Ana Paula
+            Costacurta.<br />Interpretação: inserir nome e contribuição.
+          </p>
+          <h2>Ampliação do projeto</h2>
+          <p>
+            Área para registrar versões, novos termos e orientações de
+            manutenção. Novas entradas deverão indicar fonte, revisão técnica e
+            revisão em Libras.
+          </p>
+          <h2>Acessibilidade</h2>
+          <p>
+            Área para informar recursos disponíveis, limitações conhecidas e um
+            canal institucional de contato após sua definição.
+          </p>
+        </section>
+        <section data-panel="recursos" hidden="">
+          <p class="small">Início / Recursos de apoio</p>
+          <h1>Recursos de apoio para pessoas surdas</h1>
+          <p>
+            Produtos e ferramentas para apoiar a comunicação, os estudos e as
+            atividades do dia a dia.
+          </p>
+          <div class="split">
+            <div>
+              <h2>Conheça esta seção em Libras</h2>
+              <div
+                aria-label="Espaço reservado ao vídeo de apresentação dos recursos em Libras"
+                class="video"
+                data-video="recursos"
+                role="img"
+              >
+                <strong>Apresentação em Libras</strong
+                ><span>Área reservada à gravação</span
+                ><span class="small">Sem reprodução automática</span>
+              </div>
+            </div>
+            <div>
+              <h2>Produtos e ferramentas selecionados</h2>
+              <p>
+                Os recursos serão apresentados com sua finalidade, formas de
+                acesso e limitações conhecidas.
+              </p>
+              <p class="small">
+                Seleção em preparação. Os produtos específicos ainda serão
+                informados pela equipe do projeto.
+              </p>
+              <a href="#wf-recurso-modelo">Ver a organização de um recurso</a>
+            </div>
+          </div>
+          <article
+            aria-labelledby="wf-recurso-nome"
+            class="note"
+            id="wf-recurso-modelo"
+          >
+            <h2 id="wf-recurso-nome">Nome do produto ou ferramenta</h2>
+            <p class="small">Modelo de apresentação · conteúdo a preencher</p>
+            <div class="split">
+              <div>
+                <div
+                  aria-label="Espaço reservado à imagem do recurso"
+                  class="video"
+                  role="img"
+                >
+                  <strong>Imagem do recurso</strong
+                  ><span>Com descrição textual quando informativa</span>
+                </div>
+                <details>
+                  <summary>Apresentação do recurso em Libras</summary>
+                  <div
+                    aria-label="Espaço reservado ao vídeo sobre o recurso em Libras"
+                    class="video"
+                    role="img"
+                  >
+                    <strong>Vídeo explicativo em Libras</strong
+                    ><span>Área reservada à gravação</span>
+                  </div>
+                </details>
+              </div>
+              <div>
+                <h3>Para que serve?</h3>
+                <p>
+                  Descrição breve da finalidade e das situações em que o recurso
+                  pode ajudar.
+                </p>
+                <h3>Como acessar?</h3>
+                <p>Espaço para o link oficial e as instruções de acesso.</p>
+                <h3>Disponibilidade</h3>
+                <p>Informar se é gratuito, pago ou possui recursos pagos.</p>
+                <h3>Limitações e requisitos</h3>
+                <p>
+                  Informar idioma, dispositivos compatíveis e condições de uso
+                  relevantes.
+                </p>
+                <h3>Experiência com o recurso</h3>
+                <p>
+                  Indicar se foi apenas selecionado, demonstrado ou efetivamente
+                  testado.
+                </p>
+                <p class="small">
+                  Data da consulta: a preencher.<br />Fonte das informações: a
+                  preencher.
+                </p>
+              </div>
+            </div>
+          </article>
+        </section>
+        <section data-panel="opiniao" hidden="">
+          <h1>Sua opinião sobre a proposta</h1>
+          <p>
+            Você pode explorar o site com a intérprete e responder em português
+            com apoio, ou conversar em Libras durante a orientação.
+          </p>
+          <p>
+            Estas respostas não são enviadas automaticamente. Baixe o arquivo e
+            entregue à orientadora.
+          </p>
+          <form id="op-form">
+            <label for="op1">1. Foi fácil encontrar as seções do site?</label
+            ><select id="op1" name="navegacao">
+              <option value="">Escolha</option>
+              <option>Sim</option>
+              <option>Em parte</option>
+              <option>Não</option></select
+            ><label for="op2"
+              >2. Onde você prefere encontrar os vídeos em Libras?</label
+            ><textarea id="op2" name="videos" rows="3"></textarea
+            ><label for="op3">3. O que você gostou?</label
+            ><textarea id="op3" name="gostou" rows="3"></textarea
+            ><label for="op4">4. O que ficou difícil ou precisa mudar?</label
+            ><textarea id="op4" name="mudancas" rows="4"></textarea
+            ><button type="submit">Baixar minhas respostas em TXT</button>
+            <p id="op-status" role="status"></p>
+          </form>
+        </section>
+      </main>
+      <footer>
+        <strong>Glossário HTML em Libras</strong><br /><span class="small"
+          >Projeto educacional · português e Libras</span
+        >
+        <p class="small">
+          Autora: Medllin Vitória Boichico · Orientação: Ana Paula Costacurta.
+          Protótipo acadêmico, sem vínculo com o portal oficial do IFPR.
+        </p>
+      </footer>
+    </div>
+
+    <div class="enabled" vw="">
+      <div class="active" vw-access-button=""></div>
+      <div vw-plugin-wrapper=""><div class="vw-plugin-top-wrapper"></div></div>
+    </div>
+  </body>
+</html>
