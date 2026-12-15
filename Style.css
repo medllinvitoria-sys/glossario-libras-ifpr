@@ -275,3 +275,49 @@ button {
     display: none;
   }
 }
+
+/* Acesso aos vídeos hospedados em plataformas externas. */
+#glossario-wf .video-external-link {
+  display: inline-block;
+  min-height: 44px;
+  padding: 12px 18px;
+  border: 2px solid #185b2b;
+  border-radius: 4px;
+  background: #185b2b;
+  color: #ffffff;
+  font-weight: bold;
+}
+#glossario-wf .video-external-link:hover {
+  background: #ffffff;
+  color: #185b2b;
+}
+
+/* Equipe: bloco exibido após a conclusão do TCC. */
+#glossario-wf .equipe-projeto {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 2px solid #185b2b;
+}
+#glossario-wf .equipe-foto {
+  max-width: 860px;
+  margin: 24px auto;
+}
+#glossario-wf .equipe-foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+#glossario-wf .equipe-foto figcaption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+#glossario-wf .foto-pendente {
+  padding: 32px 20px;
+  border: 2px dashed #728172;
+  background: #f1f4f0;
+  text-align: center;
+}
+#glossario-wf .equipe-creditos li {
+  margin-bottom: 10px;
+}

@@ -1,12 +1,39 @@
 "use strict";
-// Edite estes caminhos quando incluir os vídeos. Não use barra inicial (/).
-const VIDEOS = {};
-// Exemplo: VIDEOS.html = "videos/html.mov";
-// Exemplo: VIDEOS["tcc-1"] = "videos/tcc-1.mov";
+// Cole os links completos dos vídeos hospedados fora do site.
+// Exemplo: html: "https://www.youtube.com/watch?v=ID_DO_VIDEO"
+// Deixe vazio enquanto não houver um link. Não use caminhos locais.
+const VIDEOS = {
+  "boas-vindas": "",
+  doctype: "",
+  html: "",
+  head: "",
+  title: "",
+  body: "",
+  p: "",
+  recursos: "",
+  "tcc-1": "",
+  "tcc-2": "",
+  "tcc-3": "",
+  "tcc-4": "",
+  "tcc-5": "",
+  "tcc-6": "",
+  "tcc-7": "",
+  "tcc-8": "",
+  "tcc-REFERÊNCIAS": "",
+};
+// Preencha os dados da foto real da equipe. Ex.: url: "imagens/equipe.jpg".
+// Não identifique a ordem das pessoas sem conferir a fotografia.
+const FOTO_EQUIPE = {
+  url: "imagens/equipe.jpg",
+  descricao:
+    "Medllin Vitória Boichico com a intérprete de Libras Neuli da Luz Cordeiro dos Santos e a orientadora Ana Paula Costacurta.",
+  legenda: "Registro da equipe do projeto Librário IFPR.",
+  nomeInterprete: "",
+};
 const TCC = {
   1: {
     title: "1 Introdução",
-    html: "<p>O estudo de Tecnologias Web envolve termos e estruturas de HTML, linguagem utilizada para organizar o conteúdo de páginas web. O acesso a explicações desses conteúdos também em Libras constitui uma necessidade considerada neste projeto.</p><p>Durante a orientação do TCC, foram relatadas dificuldades na leitura de materiais em português e inglês e no acesso a conteúdos técnicos. A partir dessa experiência, foi proposta a organização de um site com textos em português e vídeos em Libras.</p><p>O trabalho de Henrique Castro, “Glossário de sinais HTML em Libras: uma abordagem pela comunicabilidade das pessoas surdas”, foi utilizado como fonte dos sinais e das explicações do glossário inicial (Castro, s.d.). A contribuição deste TCC está na organização do protótipo e na apresentação desses conteúdos pela autora, com os apoios descritos no método.</p><p>A pergunta que orientou o trabalho foi: como organizar um protótipo de site com conteúdos em português e Libras para consulta de termos iniciais de HTML e apresentação do TCC? O público pretendido é formado por estudantes surdos do ensino médio técnico em informática de Telêmaco Borba.</p>",
+    html: "<p>O estudo de Tecnologias Web envolve termos e estruturas de HTML, linguagem utilizada para organizar o conteúdo de páginas web. O acesso a explicações desses conteúdos também em Libras constitui uma necessidade considerada neste projeto.</p><p>Durante a orientação do TCC, foram relatadas dificuldades na leitura de materiais em português e inglês e no acesso a conteúdos técnicos. A partir dessa experiência, foi proposta a organização de um site com textos em português e vídeos em Libras.</p><p>O trabalho de Henrique Castro, “Glossário de sinais HTML em Libras: uma abordagem pela comunicabilidade das pessoas surdas”, foi utilizado como fonte dos sinais e das explicações do glossário inicial (Castro, 2025). A contribuição deste TCC está na organização do protótipo e na apresentação desses conteúdos pela autora, com os apoios descritos no método.</p><p>A pergunta que orientou o trabalho foi: como organizar um protótipo de site com conteúdos em português e Libras para consulta de termos iniciais de HTML e apresentação do TCC? O público pretendido é formado por estudantes surdos do ensino médio técnico em informática de Telêmaco Borba.</p>",
   },
   2: {
     title: "2 Objetivos",
@@ -38,7 +65,7 @@ const TCC = {
   },
   REFERÊNCIAS: {
     title: "Referências",
-    html: '<h3>Dissertação de Henrique Castro</h3><p>CASTRO, Henrique de. Glossário de sinais HTML em Libras: uma abordagem pela comunicabilidade das pessoas surdas. Dissertação. Universidade Federal Fluminense, [s.d.].</p><p><a href="https://app.uff.br/riuff/handle/1/37525">Consultar registro no RiUFF</a> · <a href="https://educapes.capes.gov.br/handle/capes/1055881">Consultar registro no eduCapes</a>. Acesso em: 8 dez. 2026.</p><p>Fonte dos sinais e das explicações selecionados para o glossário. Conferir o ano de defesa e as páginas na obra original.</p><h3>Código-fonte do Librário IFPR</h3><p>BOICHICO, Medllin Vitória. Librário IFPR: código-fonte do glossário HTML em Libras. Telêmaco Borba, 2026. Protótipo de site educacional. Repositório GitHub: glossario-libras-ifpr. Disponível em: https://github.com/medllinvitoria-sys/glossario-libras-ifpr.</p><p>Autoria acadêmica: Medllin Vitória Boichico. Orientação e desenvolvimento do primeiro protótipo: Ana Paula Costacurta, com apoio do ChatGPT e revisão da orientação.</p><p>BRASIL. Governo Digital. <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras">VLibras</a>.</p><p>W3C. <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a>, 2024.</p><p>IFPR. Modelo de TCC de Informática. Campus Telêmaco Borba. Modelo fornecido pela orientação.</p><p><a href="https://github.com/medllinvitoria-sys/glossario-libras-ifpr">Código-fonte do Librário IFPR no GitHub</a></p><p><a href="https://medllinvitoria-sys.github.io/glossario-libras-ifpr/">Endereço de publicação do protótipo</a>. Endereços informados pela equipe; disponibilidade a conferir.</p>',
+    html: '<h3>Dissertação de Henrique Castro</h3><p>CASTRO, Henrique de. Glossário de sinais HTML em Libras: uma abordagem pela comunicabilidade das pessoas surdas. 2025. 133 f. Dissertação (Mestrado Profissional em Diversidade e Inclusão) – Universidade Federal Fluminense, 2025.</p><p><a href="https://app.uff.br/riuff/handle/1/37525">Consultar registro no RiUFF</a> · <a href="https://educapes.capes.gov.br/handle/capes/1055881">Consultar registro no eduCapes</a>. Acesso em: 8 dez. 2026.</p><p>Fonte dos sinais e das explicações selecionados para o glossário. Ano de referência: 2025, conforme dc.date.issued do eduCapes. Extensão: 133 folhas. Conferir as páginas dos termos na obra original.</p><h3>Código-fonte do Librário IFPR</h3><p>BOICHICO, Medllin Vitória. Librário IFPR: código-fonte do glossário HTML em Libras. Telêmaco Borba, 2026. Protótipo de site educacional. Repositório GitHub: glossario-libras-ifpr. Disponível em: https://github.com/medllinvitoria-sys/glossario-libras-ifpr.</p><p>Autoria acadêmica: Medllin Vitória Boichico. Orientação e desenvolvimento do primeiro protótipo: Ana Paula Costacurta, com apoio do ChatGPT e revisão da orientação.</p><p>BRASIL. Governo Digital. <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras">VLibras</a>.</p><p>W3C. <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a>, 2024.</p><p>IFPR. Modelo de TCC de Informática. Campus Telêmaco Borba. Modelo fornecido pela orientação.</p><p><a href="https://github.com/medllinvitoria-sys/glossario-libras-ifpr">Código-fonte do Librário IFPR no GitHub</a></p><p><a href="https://medllinvitoria-sys.github.io/glossario-libras-ifpr/">Endereço de publicação do protótipo</a>. Endereços informados pela equipe; disponibilidade a conferir.</p>',
   },
 };
 const TERMS = [
@@ -82,52 +109,50 @@ const TERMS = [
 function showVideo(container, key, label) {
   container.replaceChildren();
   container.classList.remove("ready");
-  if (VIDEOS[key]) {
-    const player = document.createElement("video");
-    player.controls = true;
-    player.preload = "metadata";
-    player.playsInline = true;
-    player.src = VIDEOS[key];
-    player.setAttribute("aria-label", label);
-    container.append(player);
-    const direct = document.createElement("a");
-    direct.href = VIDEOS[key];
-    direct.download = "";
-    direct.textContent = "Abrir ou baixar o vídeo original";
-    const access = document.createElement("p");
-    access.append(direct);
-    container.append(access);
-    if (/\.mov(?:[?#]|$)/i.test(VIDEOS[key])) {
-      const note = document.createElement("p");
-      note.textContent =
-        "Arquivo MOV: se não reproduzir aqui, use o link para abrir ou baixar o vídeo.";
-      container.append(note);
-    }
-    container.classList.add("ready");
-    player.addEventListener(
-      "error",
-      () => {
-        const p = document.createElement("p");
-        p.textContent =
-          "Não foi possível reproduzir o vídeo neste navegador. Use o link do arquivo original ou consulte a equipe do projeto.";
-        container.append(p);
-      },
-      { once: true },
-    );
-  } else {
-    const title = document.createElement("strong");
-    title.textContent = label;
-    const p = document.createElement("span");
-    p.textContent = "Vídeo ainda não incluído neste pacote.";
-    container.append(title, p);
-  }
   container.removeAttribute("role");
   container.removeAttribute("aria-label");
+  const title = document.createElement("strong");
+  title.textContent = label;
+  container.append(title);
+  const raw = typeof VIDEOS[key] === "string" ? VIDEOS[key].trim() : "";
+  if (!raw) {
+    const status = document.createElement("span");
+    status.textContent = "Link do vídeo ainda não disponível.";
+    container.append(status);
+    return;
+  }
+  let url;
+  try {
+    url = new URL(raw);
+    if (!["https:", "http:"].includes(url.protocol))
+      throw new Error("URL inválida");
+  } catch {
+    const status = document.createElement("span");
+    status.textContent =
+      "O link deste vídeo precisa ser corrigido pela equipe.";
+    container.append(status);
+    return;
+  }
+  const link = document.createElement("a");
+  link.href = url.href;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.className = "video-external-link";
+  link.textContent = "Assistir ao vídeo em Libras (abre em nova aba)";
+  link.setAttribute(
+    "aria-label",
+    label + ". Assistir em site externo, abre em nova aba.",
+  );
+  const note = document.createElement("span");
+  note.className = "small";
+  note.textContent =
+    "O vídeo será aberto na plataforma onde está hospedado. Volte a esta aba para continuar.";
+  container.append(link, note);
 }
 const root = document.getElementById("glossario-wf");
 function page(id, moveFocus = true) {
   if (!root.querySelector('[data-panel="' + id + '"]')) id = "inicio";
-  document.querySelectorAll("video").forEach((v) => v.pause());
+
   root
     .querySelectorAll("[data-panel]")
     .forEach((e) => (e.hidden = e.dataset.panel !== id));
@@ -154,7 +179,7 @@ window.addEventListener("hashchange", () => {
 });
 function term(i) {
   const t = TERMS[i];
-  document.querySelectorAll("video").forEach((v) => v.pause());
+
   document.getElementById("wf-termo").textContent =
     (i === 0 ? "<!DOCTYPE html>" : "<" + t[0] + ">") + " — " + t[1];
   document.getElementById("wf-def").textContent = t[2];
@@ -176,7 +201,8 @@ TERMS.forEach((t, i) => {
 });
 function section() {
   const key = document.getElementById("wf-secao").value;
-  document.querySelectorAll("video").forEach((v) => v.pause());
+  document.getElementById("equipe-projeto").hidden = key !== "8";
+
   document.getElementById("wf-tcc-title").textContent =
     TCC[key].title + " em Libras";
   document.getElementById("wf-tcc-text").innerHTML = TCC[key].html;
@@ -190,6 +216,30 @@ document.getElementById("wf-secao").addEventListener("change", section);
 root
   .querySelectorAll("[data-video]")
   .forEach((c) => showVideo(c, c.dataset.video, "Apresentação em Libras"));
+function prepararFotoEquipe() {
+  const imagem = document.getElementById("equipe-imagem");
+  const pendente = document.getElementById("equipe-foto-pendente");
+  const legenda = document.getElementById("equipe-legenda");
+  if (FOTO_EQUIPE.nomeInterprete.trim()) {
+    document.getElementById("equipe-interprete").textContent =
+      FOTO_EQUIPE.nomeInterprete.trim();
+  }
+  if (!FOTO_EQUIPE.url.trim()) return;
+  imagem.alt = FOTO_EQUIPE.descricao.trim();
+  imagem.addEventListener("load", () => {
+    imagem.hidden = false;
+    pendente.hidden = true;
+    legenda.textContent = FOTO_EQUIPE.legenda.trim();
+    legenda.hidden = !legenda.textContent;
+  });
+  imagem.addEventListener("error", () => {
+    imagem.hidden = true;
+    pendente.hidden = false;
+    legenda.hidden = true;
+  });
+  imagem.src = FOTO_EQUIPE.url.trim();
+}
+prepararFotoEquipe();
 term(1);
 section();
 page(location.hash.slice(1), false);
