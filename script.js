@@ -10,7 +10,7 @@ const VIDEOS = {
   title: "https://drive.google.com/file/d/1KkPwTOCk-1vpR7VFpAvHqW5ed0_36YNv/view?usp=drive_link",
   body: "https://drive.google.com/file/d/1eNt1_YGaPejMuOd7VvBn4nfdacjLuZyk/view?usp=sharing",
   p: "https://drive.google.com/file/d/1VN4vDwoRK129DZUDjN7IrRrdOp6Jof2v/view?usp=drive_link",
-  recursos: "",
+  recursos: "https://drive.google.com/file/d/1gu-iY941FkPWzlMnSolOGb-57HSNFAp_/view?usp=sharing",
   "tcc-1": "https://drive.google.com/file/d/1GaVe23gMLtKiZZIcFT0-eRfexqB7nIEI/view?usp=sharing",
   "tcc-2": "https://drive.google.com/file/d/1mBTAQ_0kQ3nx5NaXYENgIGrUACX1oaRR/view?usp=sharing",
   "tcc-2-1": "https://drive.google.com/file/d/1H3cqQbYQLljEWXZ-ul-0Pn9rPPe6M8ED/view?usp=sharing",
