@@ -15,7 +15,10 @@ Use o manual visual entregue junto ao pacote. O site não exige compilação.
 ## Arquivos
 - index.html: estrutura e seções.
 - Style.css: toda a estilização CSS (S maiúsculo).
-- script.js: navegação, textos do TCC, glossário, vídeos e download TXT.
+- script.js: apenas os links dos vídeos do Google Drive.
+- foto.js: configuração e carregamento da foto da equipe.
+- textos.js: textos do TCC e entradas do glossário.
+- funcoes.js: navegação, iframe e inicialização.
 - documentos/: PDF resumido do TCC.
 - VIDEOS_EXTERNOS.md: instruções para cadastrar os links dos vídeos.
 
@@ -25,16 +28,16 @@ Os textos curtos do glossário são demonstrativos do protótipo anterior. Subst
 O TCC resume a situação relatada do projeto; a disponibilidade dos vídeos na versão original não significa que os arquivos estejam neste ZIP.
 Complete nome da autora, créditos da intérprete e referência de Castro.
 A seção Recursos mantém modelo a preencher; não inventa produtos selecionados.
-A avaliação em Sua opinião gera TXT local; não envia nem armazena respostas em servidor.
+A aba Sua opinião e o formulário de respostas foram retirados da versão atual.
 
 ## Edição
 Edite o objeto VIDEOS em script.js conforme VIDEOS_EXTERNOS.md. Use URLs completas https:// de plataformas externas.
-Os textos das seções acadêmicas ficam no objeto TCC. Os textos do glossário ficam em TERMS.
+Os textos das seções acadêmicas ficam no objeto TCC e as entradas do glossário em TERMS, ambos no arquivo textos.js.
 VLibras é complementar: depende de conexão externa e deverá ser verificado na publicação final.
 O site não declara conformidade integral com WCAG nem validação especializada.
 
 ## Verificação
-Abra index.html ou sirva esta pasta com um servidor local. Confira as seis abas, os termos, o menu do TCC, o TXT e a versão móvel. Após publicar, confira os links externos dos vídeos e o VLibras.
+Abra index.html ou sirva esta pasta com um servidor local. Confira as seis abas, os termos, o menu do TCC e a versão móvel. Após publicar, confira os links externos dos vídeos e o VLibras.
 
 ## Ficha de referência - dissertação
 CASTRO, Henrique de. Glossário de sinais HTML em Libras: uma abordagem pela comunicabilidade das pessoas surdas. 2025. 133 f. Dissertação (Mestrado Profissional em Diversidade e Inclusão) – Universidade Federal Fluminense, 2025.
@@ -49,12 +52,22 @@ Protótipo: https://medllinvitoria-sys.github.io/glossario-libras-ifpr/
 Endereços informados pela equipe; disponibilidade pública a conferir.
 
 
-## Vídeos por links externos
-Os botões abrem os vídeos em uma nova aba. Não há player incorporado nem envio dos vídeos ao GitHub.
-Cadastre as URLs completas no objeto VIDEOS do script.js. Deixe vazio quando o vídeo ainda não tiver link.
-O site aceita links de plataformas como YouTube, Google Drive e Vimeo ou de arquivos hospedados fora do site. Confira as permissões de acesso do público e teste cada link.
-Os arquivos MOV podem ser mantidos na hospedagem externa; a reprodução e a conversão são responsabilidades da plataforma/equipe.
-Consulte VIDEOS_EXTERNOS.md. Os links de cada vídeo ainda precisam ser informados pela equipe.
-
 ## Foto da equipe
-O bloco Quem participou do projeto aparece após a conclusão, na seção Conheça o TCC. Cadastre a foto e os créditos em FOTO_EQUIPE no script.js. Instruções em FOTO_EQUIPE.md. A foto real ainda precisa ser fornecida.
+O bloco Quem participou do projeto aparece após a conclusão, na seção Conheça o TCC. Cadastre a foto e os créditos em FOTO_EQUIPE no foto.js. Instruções em FOTO_EQUIPE.md. A foto real está incluída em imagens/equipe.webp e configurada em foto.js.
+
+## Vídeos do Google Drive incorporados
+Preencha VIDEOS no início de script.js com os links de compartilhamento de cada vídeo do Google Drive.
+O site converte /file/d/ID/view para /file/d/ID/preview e cria um iframe responsivo na própria página.
+Também aceita links /open?id=ID e preserva resourcekey quando informado. Não há redirecionamento automático para outra aba.
+Confira as permissões de visualização e se o vídeo terminou de processar no Drive. Teste com um perfil do público do site.
+Ao mudar de seção ou de termo, o player é removido para interromper a reprodução. Ao voltar, o vídeo reinicia.
+Leia VIDEOS_EXTERNOS.md. Não é necessário enviar os arquivos de vídeo ao GitHub.
+
+## Tradução e interpretação de Libras–Português
+Neuli da Luz Cordeiro dos Santos.
+
+## Separação dos scripts
+Carregue todos os arquivos na ordem já definida em index.html: script.js, foto.js, textos.js, funcoes.js. Use defer; não use async.
+O link do vídeo doctype informado pela equipe já está em script.js. Os demais campos continuam prontos para preenchimento.
+Ao atualizar a versão anterior, envie index.html e os quatro arquivos .js ao repositório. Preserve os arquivos de imagem, os documentos e Style.css.
+Textos fixos de títulos, créditos e navegação continuam em index.html. O conteúdo dinâmico do TCC e do glossário está em textos.js.

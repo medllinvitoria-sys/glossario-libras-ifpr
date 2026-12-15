@@ -5,7 +5,11 @@
     <meta content="width=device-width,initial-scale=1" name="viewport" />
     <title>Glossário HTML em Libras | Medllin Vitória Boichico</title>
     <link href="Style.css" rel="stylesheet" />
-    <script defer="True" src="script.js"></script>
+    <!-- Preserve esta ordem: configurações, foto, textos e funções. -->
+    <script defer src="script.js"></script>
+    <script defer src="foto.js"></script>
+    <script defer src="textos.js"></script>
+    <script defer src="funcoes.js"></script>
   </head>
   <body>
     <noscript
@@ -16,7 +20,7 @@
       <div class="top">
         <a href="#wf-conteudo">Ir para o conteúdo</a
         ><span class="small"
-          >Protótipo inicial · vídeos por links externos</span
+          >Protótipo inicial · vídeos do Google Drive na página</span
         >
       </div>
       <header>
@@ -37,9 +41,7 @@
         ><button aria-pressed="false" data-page="recursos" type="button">
           Recursos de apoio</button
         ><button aria-pressed="false" data-page="fontes" type="button">
-          Fontes e continuidade</button
-        ><button aria-pressed="false" data-page="opiniao" type="button">
-          Sua opinião
+          Fontes e continuidade
         </button>
       </nav>
       <main id="wf-conteudo" tabindex="-1">
@@ -56,9 +58,7 @@
               >
                 <strong>Vídeo de boas-vindas em Libras</strong
                 ><span>Espaço para o link do vídeo da estudante</span
-                ><span class="small"
-                  >Vídeo hospedado em plataforma externa</span
-                >
+                ><span class="small">Player do Google Drive nesta página</span>
               </div>
             </div>
             <div>
@@ -95,7 +95,7 @@
               >
                 <strong>Vídeo do termo em Libras</strong
                 ><span>Espaço para link externo</span
-                ><span class="small">Acesso por link externo</span>
+                ><span class="small">Reprodução nesta página</span>
               </div>
             </div>
             <div>
@@ -167,10 +167,11 @@
             <h2 id="equipe-title">Quem participou do projeto</h2>
             <p>
               Este projeto foi desenvolvido por Medllin Vitória Boichico, com
-              orientação da professora Ana Paula Costacurta e apoio de tradução
-              e interpretação de Libras–Português. A colaboração envolveu a
-              compreensão dos materiais, a preparação dos conteúdos e a produção
-              dos vídeos em Libras.
+              orientação da professora Ana Paula Costacurta e apoio de Neuli da
+              Luz Cordeiro dos Santos, tradutora e intérprete de
+              Libras–Português. A colaboração envolveu a compreensão dos
+              materiais, a preparação dos conteúdos e a produção dos vídeos em
+              Libras.
             </p>
             <figure class="equipe-foto">
               <img id="equipe-imagem" hidden="" alt="" />
@@ -190,7 +191,9 @@
               </li>
               <li>
                 <strong>Tradução e interpretação de Libras–Português:</strong>
-                <span id="equipe-interprete">nome a informar</span>.
+                <span id="equipe-interprete"
+                  >Neuli da Luz Cordeiro dos Santos</span
+                >.
               </li>
             </ul>
           </section>
@@ -274,8 +277,9 @@
           </div>
           <h2>Equipe e contribuições</h2>
           <p>
-            Estudante: autoria e produção em Libras.<br />Orientação: Ana Paula
-            Costacurta.<br />Interpretação: inserir nome e contribuição.
+            Estudante: Medllin Vitória Boichico — autoria e produção em
+            Libras.<br />Orientação: Ana Paula Costacurta.<br />Tradução e
+            interpretação de Libras–Português: Neuli da Luz Cordeiro dos Santos.
           </p>
           <h2>Ampliação do projeto</h2>
           <p>
@@ -307,7 +311,7 @@
               >
                 <strong>Apresentação em Libras</strong
                 ><span>Espaço para link externo</span
-                ><span class="small">Acesso por link externo</span>
+                ><span class="small">Reprodução nesta página</span>
               </div>
             </div>
             <div>
@@ -380,41 +384,16 @@
             </div>
           </article>
         </section>
-        <section data-panel="opiniao" hidden="">
-          <h1>Sua opinião sobre a proposta</h1>
-          <p>
-            Você pode explorar o site com a intérprete e responder em português
-            com apoio, ou conversar em Libras durante a orientação.
-          </p>
-          <p>
-            Estas respostas não são enviadas automaticamente. Baixe o arquivo e
-            entregue à orientadora.
-          </p>
-          <form id="op-form">
-            <label for="op1">1. Foi fácil encontrar as seções do site?</label
-            ><select id="op1" name="navegacao">
-              <option value="">Escolha</option>
-              <option>Sim</option>
-              <option>Em parte</option>
-              <option>Não</option></select
-            ><label for="op2"
-              >2. Onde você prefere encontrar os vídeos em Libras?</label
-            ><textarea id="op2" name="videos" rows="3"></textarea
-            ><label for="op3">3. O que você gostou?</label
-            ><textarea id="op3" name="gostou" rows="3"></textarea
-            ><label for="op4">4. O que ficou difícil ou precisa mudar?</label
-            ><textarea id="op4" name="mudancas" rows="4"></textarea
-            ><button type="submit">Baixar minhas respostas em TXT</button>
-            <p id="op-status" role="status"></p>
-          </form>
-        </section>
       </main>
       <footer>
         <strong>Glossário HTML em Libras</strong><br /><span class="small"
           >Projeto educacional · português e Libras</span
         >
         <p class="small">
-          Autora: Medllin Vitória Boichico · Orientação: Ana Paula Costacurta.
+          Autora: Medllin Vitória Boichico.<br />
+          Orientação: Ana Paula Costacurta.<br />
+          Tradução e interpretação de Libras–Português: Neuli da Luz Cordeiro
+          dos Santos.<br />
           Protótipo acadêmico, sem vínculo com o portal oficial do IFPR.
         </p>
       </footer>
