@@ -4,12 +4,12 @@
 // Deixe vazio enquanto não houver um link. Não use caminhos locais.
 const VIDEOS = {
   "boas-vindas": "",
-  doctype: "",
-  html: "",
-  head: "",
-  title: "",
-  body: "",
-  p: "",
+  doctype: "https://drive.google.com/file/d/1lOC4jLlxqp4WlXIu2FN39MgNWjVVJbtZ/view?usp=drive_link",
+  html: "https://drive.google.com/file/d/1FMJX6KPQHLo5Dy6B4HpcgN1Od9KtOjg5/view?usp=sharing",
+  head: "https://drive.google.com/file/d/1p6zuj493xsN6cHvNKqjn3gvPwBsyLjwR/view?usp=drive_link",
+  title: "https://drive.google.com/file/d/1KkPwTOCk-1vpR7VFpAvHqW5ed0_36YNv/view?usp=drive_link",
+  body: "https://drive.google.com/file/d/1eNt1_YGaPejMuOd7VvBn4nfdacjLuZyk/view?usp=sharing",
+  p: "https://drive.google.com/file/d/1VN4vDwoRK129DZUDjN7IrRrdOp6Jof2v/view?usp=drive_link",
   recursos: "",
   "tcc-1": "",
   "tcc-2": "",
